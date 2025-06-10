@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    
+    <!-- English Version (Primary) -->
+    <url>
+        <loc>https://brainrotmerge.online/</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://brainrotmerge.online/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://brainrotmerge.online/de.html" />
+        <xhtml:link rel="alternate" hreflang="es" href="https://brainrotmerge.online/es.html" />
+        <xhtml:link rel="alternate" hreflang="fr" href="https://brainrotmerge.online/fr.html" />
+        <xhtml:link rel="alternate" hreflang="ja" href="https://brainrotmerge.online/ja.html" />
+        <xhtml:link rel="alternate" hreflang="ko" href="https://brainrotmerge.online/kr.html" />
+    </url>
+    
+    <url>
+        <loc>https://brainrotmerge.online/index.html</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://brainrotmerge.online/index.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://brainrotmerge.online/de.html" />
+        <xhtml:link rel="alternate" hreflang="es" href="https://brainrotmerge.online/es.html" />
+        <xhtml:link rel="alternate" hreflang="fr" href="https://brainrotmerge.online/fr.html" />
+        <xhtml:link rel="alternate" hreflang="ja" href="https://brainrotmerge.online/ja.html" />
+        <xhtml:link rel="alternate" hreflang="ko" href="https://brainrotmerge.online/kr.html" />
+    </url>
+    
+    <!-- German Version -->
+    <url>
+        <loc>https://brainrotmerge.online/de.html</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://brainrotmerge.online/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://brainrotmerge.online/de.html" />
+        <xhtml:link rel="alternate" hreflang="es" href="https://brainrotmerge.online/es.html" />
+        <xhtml:link rel="alternate" hreflang="fr" href="https://brainrotmerge.online/fr.html" />
+        <xhtml:link rel="alternate" hreflang="ja" href="https://brainrotmerge.online/ja.html" />
+        <xhtml:link rel="alternate" hreflang="ko" href="https://brainrotmerge.online/kr.html" />
+    </url>
+    
+    <!-- Spanish Version -->
+    <url>
+        <loc>https://brainrotmerge.online/es.html</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://brainrotmerge.online/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://brainrotmerge.online/de.html" />
+        <xhtml:link rel="alternate" hreflang="es" href="https://brainrotmerge.online/es.html" />
+        <xhtml:link rel="alternate" hreflang="fr" href="https://brainrotmerge.online/fr.html" />
+        <xhtml:link rel="alternate" hreflang="ja" href="https://brainrotmerge.online/ja.html" />
+        <xhtml:link rel="alternate" hreflang="ko" href="https://brainrotmerge.online/kr.html" />
+    </url>
+    
+    <!-- French Version -->
+    <url>
+        <loc>https://brainrotmerge.online/fr.html</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://brainrotmerge.online/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://brainrotmerge.online/de.html" />
+        <xhtml:link rel="alternate" hreflang="es" href="https://brainrotmerge.online/es.html" />
+        <xhtml:link rel="alternate" hreflang="fr" href="https://brainrotmerge.online/fr.html" />
+        <xhtml:link rel="alternate" hreflang="ja" href="https://brainrotmerge.online/ja.html" />
+        <xhtml:link rel="alternate" hreflang="ko" href="https://brainrotmerge.online/kr.html" />
+    </url>
+    
+    <!-- Japanese Version -->
+    <url>
+        <loc>https://brainrotmerge.online/ja.html</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://brainrotmerge.online/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://brainrotmerge.online/de.html" />
+        <xhtml:link rel="alternate" hreflang="es" href="https://brainrotmerge.online/es.html" />
+        <xhtml:link rel="alternate" hreflang="fr" href="https://brainrotmerge.online/fr.html" />
+        <xhtml:link rel="alternate" hreflang="ja" href="https://brainrotmerge.online/ja.html" />
+        <xhtml:link rel="alternate" hreflang="ko" href="https://brainrotmerge.online/kr.html" />
+    </url>
+    
+    <!-- Korean Version -->
+    <url>
+        <loc>https://brainrotmerge.online/kr.html</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://brainrotmerge.online/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://brainrotmerge.online/de.html" />
+        <xhtml:link rel="alternate" hreflang="es" href="https://brainrotmerge.online/es.html" />
+        <xhtml:link rel="alternate" hreflang="fr" href="https://brainrotmerge.online/fr.html" />
+        <xhtml:link rel="alternate" hreflang="ja" href="https://brainrotmerge.online/ja.html" />
+        <xhtml:link rel="alternate" hreflang="ko" href="https://brainrotmerge.online/kr.html" />
+    </url>
+    
+    <!-- Important Files -->
+    <url>
+        <loc>https://brainrotmerge.online/llms.txt</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://brainrotmerge.online/llms-full.txt</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://brainrotmerge.online/robots.txt</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+</urlset> 
